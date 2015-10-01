@@ -1,4 +1,4 @@
-Việc được sử dụng 3G miễn phí là nguyện vọng của khá nhiều người dùng, với nhu cầu sử dụng mạng 3G đang ngày càng gia tăng thì đối với những bạn học sinh, sinh viên đang ngồi trên ghê nhà trường việc sử dụng 3G giá rẻ là điều luôn được quan tâm hàng đầu. Đăng ký gói [MiSVKM Viettel](http://www.tongdaiviettel.info/2015/08/dang-ky-misvkm-viettel-25k-2gb.html) ngày để nhận ngay 2GB data 3G tốc độ cao chỉ với 25.000đ đăng ký trong tháng mà thôi.
+![misvkm viettel](http://1.bp.blogspot.com/-q-RXNGoxO7s/Vc1q2XEDSyI/AAAAAAAACdQ/l34DvU01Deg/s400/dang-ky-misvkm-viettel.jpg)Việc được sử dụng 3G miễn phí là nguyện vọng của khá nhiều người dùng, với nhu cầu sử dụng mạng 3G đang ngày càng gia tăng thì đối với những bạn học sinh, sinh viên đang ngồi trên ghê nhà trường việc sử dụng 3G giá rẻ là điều luôn được quan tâm hàng đầu. Đăng ký gói [MiSVKM Viettel](http://www.tongdaiviettel.info/2015/08/dang-ky-misvkm-viettel-25k-2gb.html) ngày để nhận ngay 2GB data 3G tốc độ cao chỉ với 25.000đ đăng ký trong tháng mà thôi.
 
 
 Cách [cai 3g viettel](http://www.tongdaiviettel.info/2015/08/cach-dang-ky-3g-viettel.html) MISVKM  miễn phí 3GB:
